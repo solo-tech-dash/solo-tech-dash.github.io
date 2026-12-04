@@ -1,0 +1,324 @@
+/* ===== General ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Raleway", sans-serif;
+    font-size: 16px;
+    background-color: white;
+    color: black;
+}
+h1, h2, h3, h4 {
+    font-family: "Oswald", "Arial Narrow", sans-serif;
+}
+.container {
+    width: 1198px;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+}
+.left { float: left; }
+.right { float: right; }
+
+/* ===== Navigation ===== */
+.navbar {
+    height: 78px;
+}
+.logo {
+    float: left;
+    margin-top: 16px;
+    font-size: 30px;
+    color: #977067;
+    text-transform: uppercase;
+}
+.nav-links {
+    float: right;
+    margin-top: 30px;
+    list-style-type: none;
+}
+.nav-links li {
+    display: inline-block;
+    margin-left: 15px;
+}
+.nav-links li a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ===== Hero ===== */
+.hero {
+    height: 656px;
+    background-color: #151314;
+    background-image: url("../assets/images/hero.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: white;
+}
+.hero h1 {
+    margin-top: 240px;
+    font-size: 66px;
+    color: #c69f7b;
+    text-transform: uppercase;
+}
+.hero h1 span {
+    color: #977067;
+}
+.hero a {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 16px;
+    background-color: #362d2a;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ===== Feature cards ===== */
+.top-cards {
+    margin-top: 62px;
+}
+.card {
+    width: 582px;
+    height: 342px;
+    padding-top: 94px;
+    padding-left: 58px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: white;
+    text-shadow: 2px 2px 6px black;
+}
+.card h2 {
+    font-size: 34px;
+    text-transform: uppercase;
+}
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+.seasonal {
+    background-image: url("../assets/images/seasonal.jpg");
+}
+.bundle {
+    background-image: url("../assets/images/bundle.jpg");
+}
+.varieties {
+    background-image: url("../assets/images/varieties.jpg");
+}
+.barista {
+    background-image: url("../assets/images/barista.jpg");
+}
+.sellers {
+    background-image: url("../assets/images/sellers.jpg");
+}
+.news {
+    background-image: url("../assets/images/news.jpg");
+}
+
+/* ===== Section titles ===== */
+.section-title {
+    width: 300px;
+    margin: 0 auto 30px auto;
+    text-align: center;
+}
+.section-title p {
+    color: #c69f7b;
+}
+.section-title h2 {
+    font-size: 27px;
+    text-transform: uppercase;
+}
+.section-title hr {
+    margin-top: 4px;
+    border: 1px solid #c69f7b;
+}
+
+/* ===== Products ===== */
+.merchandise {
+    margin-top: 96px;
+}
+.product {
+    float: left;
+    width: 291px;
+    margin-right: 11px;
+    margin-bottom: 11px;
+}
+.product.last {
+    margin-right: 0;
+}
+.product img {
+    display: block;
+}
+.product h3 {
+    margin-top: 3px;
+    font-size: 20px;
+}
+
+/* ===== Discount banner ===== */
+.discount {
+    height: 342px;
+    margin-top: 62px;
+    padding-top: 102px;
+    background-image: url("../assets/images/discount.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 5px black;
+}
+.discount h2 {
+    font-size: 36px;
+    text-transform: uppercase;
+}
+.discount a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 16px;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #333333;
+    font-weight: bold;
+    text-decoration: none;
+    text-shadow: none;
+}
+.sale {
+    margin-top: 62px;
+}
+.bottom-cards {
+    margin-top: 62px;
+}
+.bottom-cards .card {
+    margin-bottom: 36px;
+}
+
+/* ===== Reservation form ===== */
+.reservation {
+    margin-top: 55px;
+    margin-bottom: 62px;
+}
+.form-box {
+    width: 593px;
+    height: 636px;
+    padding: 30px 31px;
+    background-color: #f2f2f2;
+}
+.form-box label {
+    font-weight: bold;
+}
+.field {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin-top: 8px;
+    margin-bottom: 14px;
+    padding-left: 12px;
+    padding-right: 12px;
+    border: 1px solid white;
+    background-color: white;
+}
+textarea.field {
+    height: 178px;
+    padding-top: 12px;
+}
+.form-box h4, .time {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 16px;
+}
+.payment {
+    text-align: center;
+}
+.payment h3 {
+    font-size: 21px;
+}
+.send-button {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin-top: 12px;
+    border: none;
+    background-color: #c69f7b;
+    font-weight: bold;
+}
+
+/* ===== Footer ===== */
+.footer {
+    height: 299px;
+    padding-top: 49px;
+    background-color: #1d1210;
+    background-image: url("../assets/images/footer-bg.jpg");
+    background-size: cover;
+    background-position: center center;
+    color: white;
+}
+.column {
+    float: left;
+    width: 291px;
+    margin-right: 11px;
+}
+.column.last {
+    margin-right: 0;
+}
+.column h3 {
+    margin-bottom: 14px;
+    font-size: 20px;
+}
+.column h3.search-title {
+    margin-top: 22px;
+}
+.muted {
+    color: #c9b4a6;
+}
+.footer table {
+    border-collapse: collapse;
+}
+.footer th, .footer td {
+    padding-right: 4px;
+    text-align: left;
+}
+.search-box {
+    width: 165px;
+    height: 42px;
+    padding-left: 8px;
+}
+.search-button {
+    width: 78px;
+    height: 42px;
+    border: none;
+    background-color: #c69f7b;
+    font-weight: bold;
+}
+.bottom-bar {
+    height: 59px;
+    background-color: #1d1210;
+    color: white;
+}
+.bottom-logo {
+    float: left;
+    width: 399px;
+    margin-top: 15px;
+    text-align: center;
+}
+.social {
+    float: left;
+    width: 400px;
+    margin-top: 15px;
+    text-align: center;
+}
+.social img {
+    border-radius: 50%;
+}
+.copyright {
+    float: left;
+    width: 399px;
+    margin-top: 17px;
+    text-align: center;
+}
